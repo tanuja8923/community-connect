@@ -1,0 +1,9 @@
+<resources>
+    <color name="brand">#1565C0</color>
+    <style name="Theme.CommunityConnect" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.CommunityConnect.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/brand</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.CommunityConnect</item>
+    </style>
+</resources>
